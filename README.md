@@ -31,15 +31,6 @@ docker-compose up -d
 | 11470 | Local API |
 | 12470 | External API |
 
-### Environment Variables
-
-Create a `.env` file if you need custom configuration:
-
-```bash
-cp .env.example .env
-# Edit .env with your settings
-```
-
 ## Usage
 
 Once started, access:
